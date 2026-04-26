@@ -35,3 +35,23 @@ http://127.0.0.1:8000
 - Ao reiniciar a aplicacao, as regras voltam para os exemplos padrao.
 - O motor decide quais acoes retornar, mas nao executa as acoes.
 - A tela de simulacao mostra o payload de entrada, o objeto JSON de saida e a rastreabilidade da avaliacao.
+
+## Deploy no Streamlit Community Cloud
+
+O arquivo de entrada para Streamlit Cloud e:
+
+```text
+streamlit_app.py
+```
+
+Configuracao sugerida no Streamlit Community Cloud:
+
+- Repository: repositório GitHub onde este projeto for publicado
+- Branch: `main` ou `master`
+- Main file path: `streamlit_app.py`
+
+Dependencias:
+
+```text
+requirements.txt
+```
